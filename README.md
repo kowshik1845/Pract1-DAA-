@@ -18,7 +18,8 @@ Linear Search: Linear Search checks each item one by one until it finds the requ
 Binary Search: Binary Search finds an item by checking the middle element first and then searching only the left or right half. It works only on a sorted list.
 
 CONCLUSION: Use Linear Search for small or unsorted lists, and Binary Search for large, sorted lists to get faster results.
-**
+
+
                    PRACTICAL3**
 SUMMARY OF PRACTICAL 3: In practical3 we learn about heap sort 
 In that we learn about MAX and MIN heap sort also
@@ -28,6 +29,7 @@ MIN HEAP:A Min Heap is a complete binary tree where the parent node is smaller t
 Ascending order (small → large) → use a Max Heap.
 Descending order (large → small) → use a Min Heap.
 CONCLUSION:Heap sorting is a simple and efficient sorting method that uses a **heap data structure**. It arranges the elements in the required order by repeatedly selecting the largest or smallest element. **Max Heap is used for ascending order**, and **Min Heap is used for descending order**.
+
 
 
           ** **PRACTICAL-4****
