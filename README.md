@@ -40,6 +40,8 @@ The iterative factorial program uses a loop to multiply numbers from 1 to n
 
 CONCLUSION: Both iterative and recursive methods correctly calculate the factorial of a number. The iterative approach is more memory-efficient and faster for larger values, while the recursive approach is simpler and demonstrates the concept of recursion clearly. The choice of method depends on the program's requirements and readability.
 
+
+
  **    PRACTICAL-07**
        # Coin Change Problem using Dynamic Programming
 SUMMARY:
@@ -47,6 +49,8 @@ The Coin Change (Making Change) problem was implemented using the Dynamic Progra
 CONCLUSION:
 The experiment successfully demonstrates the use of Dynamic Programming to solve the Coin Change problem.
 The program correctly finds the minimum number of coins required for the given amount and demonstrates how dynamic programming can be applied to optimization problems.
+
+
   
   ** **PRACTICAL-05** **
    # KNAPSACK USING DYNAMIC ALGORITHM
@@ -56,6 +60,8 @@ The 0/1 Knapsack problem is solved using Dynamic Programming by creating a table
 Conclusion
 Dynamic Programming provides an efficient way to solve the Knapsack problem by avoiding repeated calculations. The algorithm finds the maximum value that can be carried within the given capacity.
 **
+
+
 # PRACTICAL-06**
 #Implementation of chain matrix multiplication using dynamic
 programming.
@@ -64,6 +70,8 @@ Matrix Chain Multiplication uses **Dynamic Programming** to find the best order 
 CONCLUSION:
 The algorithm finds the **minimum number of scalar multiplications** efficiently. Its time complexity is O(n³) and space complexity is O(n²).
 **
+
+
 **PRACTICAL-08**
 In this class we learned about BFS-BREADTH FIRST SEARCH & 
                                DFS-DEAPTH FIRST SEARCH
@@ -73,6 +81,8 @@ Both use an adjacency list to store the graph and a visited set to avoid revisit
 Conclusion
 DFS is useful for path finding and exploring deep structures, while BFS is better for finding the shortest path in an unweighted graph. Both are simple and efficient for graph traversal.
 
+
+
 **PRACTICAL-09**  PRIMS ALGORITHM
 SUMMARY:Prim’s Algorithm is a greedy algorithm used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph. 
 It starts from any vertex and repeatedly selects the minimum-weight edge that connects a visited vertex to an unvisited vertex.
@@ -80,6 +90,8 @@ This process continues until all vertices are included.
 CONCLUSION:Prim’s Algorithm provides an efficient way to connect all vertices
 of a graph with the minimum possible total edge weight and without forming cycles.
 It is commonly used in network design, road systems, computer networks, and cable connections.
+
+
 
 **#PRACTICAL-10**
 Kruskal’s algorithm is used to find the Minimum Spanning Tree (MST) of a connected, weighted, undirected graph.
@@ -92,6 +104,8 @@ Summary
 - Continues until V-1 edges are selected.
 - Produces a Minimum Spanning Tree with minimum total cost.
 
+
+
  **#PRACTICAL-11**
 - Summary
 - Floyd-Warshall algorithm finds the shortest paths between all pairs of vertices.
@@ -101,6 +115,8 @@ Summary
 Floyd-Warshall algorithm is used to find the shortest paths between every pair of vertices in a weighted graph. It efficiently updates distances by considering all possible intermediate vertices.
 Time Complexity: \(O(V^3)\)
 Space Complexity: \(O(V^2)\)
+
+
 
 **#PRACTICAL-12**
 Summary
